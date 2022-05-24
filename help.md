@@ -1,3 +1,4 @@
+```
                      This file is part of TeenyMUD II.
                 Copyright(C) 1993, 1994, 1995 by Jason Downs.
                       Copyright(C) 1992, Sean Coates.
@@ -18,6 +19,7 @@ the Free Software Foundation, Inc., 59 Temple Place - Suite 330, Boston,
 MA 02111-1307, USA.
 
 VERSION: 2.0.5
+```
 
 ### summary
 SUMMARY
